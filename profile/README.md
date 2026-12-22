@@ -1,4 +1,4 @@
-# EO Tools
+# Eozilla
 
 We build Eozilla, a suite of tools for packaging and running Earth observation
 workflows and serving them through OGC API – Processes.
