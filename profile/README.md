@@ -11,5 +11,5 @@ jobs without setting up a server.
 | --- | --- |
 | Build, package, or serve a processing workflow | [Eozilla](https://github.com/eozilla/eozilla) |
 | Browse processes, inspect jobs, and view results in a browser | [Eozilla App](https://github.com/eozilla/eozilla-app) |
-| Test Earth Observation Application Packages locally | [Eozilla EOAP](https://github.com/eozilla/eozilla-eoap) |
 | Integrate Eozilla with Apache Airflow | [Eozilla Airflow](https://github.com/eozilla/eozilla-airflow) |
+| Experimental OGC API – Processes – DRU extension for the Wraptile server | [Eozilla cwltool](https://github.com/eozilla/eozilla-cwltool) |
